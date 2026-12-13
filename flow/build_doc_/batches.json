@@ -1,0 +1,33 @@
+[
+ {
+  "id": "indic-20261213T030903-0",
+  "model": "indic",
+  "service": "indic",
+  "handle": "batch_4e5ccf75cae74a818e2ef8c0",
+  "keys": [
+   "cfc6e06aff9d16ce2be16d6609ae8e330b30deaa09645430593eb269bdf1f32b",
+   "6a849012e5e21f4a5fc470ab8f9d77e751a0ce8750655e8e8ecb2a955a2affba",
+   "4a0aee1bfb9d4c167f984798ebec97044a6b07b805b98d7e28cffcfe8ae202ec",
+   "8ac09e120e7adf912cc61ebb3b1c796978c52c106117ffe6b974e66ff825410c",
+   "c0d3321bd4cea4abe53b6e89a9fbe48ff3bfd7a1499e78687d5c3a73d40f5dbd",
+   "0163ee8f4e382b15fe786a664123e7b87c5598f1ed08fe9072cdf258d2d8b5d7",
+   "f8f0216af3ee111433f6936516fd789eb1fe00fc2ef87e7fc3145b7c72d7c9be",
+   "60c67805e5d86448dac35c930bab352fc4924962c3addc53569fdbcb948d12d2",
+   "3b0da479581826815c6ffcc3f6a1d090cdab3479b3cdffbf766e65e968d5631d",
+   "f541228ece83dd2e32a52855e6d40c2edccc8e49cae782e3dbb58ad6408fab8f",
+   "e64c6d3d75ba13572993e9a36b8295a0648fc706b00ef0a790e97bb0375c4197"
+  ],
+  "files": [
+   "f_454f7f293e3bfecc",
+   "f_530723b9f4c218e3",
+   "f_7ee9412b2f0afd86",
+   "f_b973140d41ade26b",
+   "f_f680eab9b139f4c9"
+  ],
+  "sent_at": "2026-12-13T03:09:03.672131+00:00",
+  "state": "done",
+  "cost": 0.054400000000000004,
+  "closed_at": "2026-12-13T03:12:05.863971+00:00",
+  "answers": 11
+ }
+]
