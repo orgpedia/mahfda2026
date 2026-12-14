@@ -2,7 +2,7 @@
  "dept": "mahfda2026",
  "grs": 21,
  "set_aside": 0,
- "date": "2026-12-13",
+ "date": "2026-12-15",
  "run": {
   "listed": 21,
   "to_read": 21,
@@ -10,6 +10,9 @@
   "set_aside": 0,
   "failed": 0,
   "excluded": 0,
+  "in_part": 0,
+  "unread_grs": 0,
+  "unread_pages": 0,
   "not_read": 0
  },
  "numbers": {
@@ -74,10 +77,10 @@
    "from 2020": 9.5
   },
   "no issue date": {
-   "all": 33.3,
+   "all": 28.6,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 33.3
+   "from 2020": 28.6
   },
   "no GR code": {
    "all": 9.5,
@@ -92,10 +95,10 @@
    "from 2020": 0.0
   },
   "no decision section": {
-   "all": 14.3,
+   "all": 9.5,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 14.3
+   "from 2020": 9.5
   },
   "no masthead section": {
    "all": 9.5,
@@ -104,16 +107,16 @@
    "from 2020": 9.5
   },
   "no signature section": {
-   "all": 14.3,
-   "before 2010": null,
-   "2010-2019": null,
-   "from 2020": 14.3
-  },
-  "a section found without its heading": {
    "all": 9.5,
    "before 2010": null,
    "2010-2019": null,
    "from 2020": 9.5
+  },
+  "a section found without its heading": {
+   "all": 4.8,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 4.8
   },
   "with tables": {
    "all": 33.3,
@@ -152,10 +155,10 @@
    "from 2020": 0.0
   },
   "flagged: suspect characters": {
-   "all": 38.1,
+   "all": 4.8,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 38.1
+   "from 2020": 4.8
   },
   "issue date = portal's date (of those read)": {
    "all": 100.0,
@@ -281,13 +284,13 @@
   },
   "no issue date": {
    "all": [
-    7,
+    6,
     21
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    7,
+    6,
     21
    ]
   },
@@ -317,13 +320,13 @@
   },
   "no decision section": {
    "all": [
-    3,
+    2,
     21
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    3,
+    2,
     21
    ]
   },
@@ -341,25 +344,25 @@
   },
   "no signature section": {
    "all": [
-    3,
+    2,
     21
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    3,
+    2,
     21
    ]
   },
   "a section found without its heading": {
    "all": [
-    2,
+    1,
     21
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    2,
+    1,
     21
    ]
   },
@@ -437,26 +440,26 @@
   },
   "flagged: suspect characters": {
    "all": [
-    8,
+    1,
     21
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    8,
+    1,
     21
    ]
   },
   "issue date = portal's date (of those read)": {
    "all": [
-    14,
-    14
+    15,
+    15
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    14,
-    14
+    15,
+    15
    ]
   },
   "GR code = portal's code (of those read)": {
@@ -473,34 +476,6 @@
   }
  },
  "issues": {
-  "core:text_broken_reph": {
-   "step": "text",
-   "severity": "warning",
-   "issues": 11,
-   "share": 23.8,
-   "grs": 5
-  },
-  "core:text_left": {
-   "step": "text",
-   "severity": "info",
-   "issues": 11,
-   "share": 23.8,
-   "grs": 5
-  },
-  "core:text_suspect": {
-   "step": "text_check",
-   "severity": "info/warning",
-   "issues": 12,
-   "share": 38.1,
-   "grs": 8
-  },
-  "core:section_inferred": {
-   "step": "role_check",
-   "severity": "info",
-   "issues": 2,
-   "share": 9.5,
-   "grs": 2
-  },
   "core:block_unfinished": {
    "step": "block_check",
    "severity": "info",
@@ -525,9 +500,16 @@
   "core:role_missing": {
    "step": "role_check",
    "severity": "warning",
-   "issues": 16,
-   "share": 33.3,
-   "grs": 7
+   "issues": 14,
+   "share": 28.6,
+   "grs": 6
+  },
+  "core:text_suspect": {
+   "step": "text_check",
+   "severity": "info",
+   "issues": 1,
+   "share": 4.8,
+   "grs": 1
   },
   "core:table_total": {
    "step": "table_check",
@@ -539,6 +521,13 @@
   "core:table_rows_missing": {
    "step": "table_check",
    "severity": "warning",
+   "issues": 1,
+   "share": 4.8,
+   "grs": 1
+  },
+  "core:section_inferred": {
+   "step": "role_check",
+   "severity": "info",
    "issues": 1,
    "share": 4.8,
    "grs": 1
